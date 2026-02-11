@@ -1,0 +1,16 @@
+D:\TMelmax\DEVELOPMENT\MY\MAXMODULE\bin\MaxModule.dll
+D:\TMelmax\DEVELOPMENT\MY\MAXMODULE\bin\MaxModule.pdb
+D:\TMelmax\DEVELOPMENT\MY\MAXMODULE\bin\MaxModule.xml
+D:\TMelmax\DEVELOPMENT\MY\MAXMODULE\obj\Debug\MaxModule.dll
+D:\TMelmax\DEVELOPMENT\MY\MAXMODULE\obj\Debug\MaxModule.xml
+D:\TMelmax\DEVELOPMENT\MY\MAXMODULE\obj\Debug\MaxModule.pdb
+D:\TMelmax\DEVELOPMENT\MY\MAXMODULE\obj\Debug\MaxModule.vbprojResolveAssemblyReference.cache
+D:\CIMB\MALAYSIA\application\MAXMODULE\bin\MaxModule.dll
+D:\CIMB\MALAYSIA\application\MAXMODULE\bin\MaxModule.pdb
+D:\CIMB\MALAYSIA\application\MAXMODULE\bin\MaxModule.xml
+D:\CIMB\MALAYSIA\application\MAXMODULE\bin\MaxGeneric.dll
+D:\CIMB\MALAYSIA\application\MAXMODULE\bin\MaxGeneric.pdb
+D:\CIMB\MALAYSIA\application\MAXMODULE\obj\Debug\MaxModule.vbprojResolveAssemblyReference.cache
+D:\CIMB\MALAYSIA\application\MAXMODULE\obj\Debug\MaxModule.dll
+D:\CIMB\MALAYSIA\application\MAXMODULE\obj\Debug\MaxModule.xml
+D:\CIMB\MALAYSIA\application\MAXMODULE\obj\Debug\MaxModule.pdb

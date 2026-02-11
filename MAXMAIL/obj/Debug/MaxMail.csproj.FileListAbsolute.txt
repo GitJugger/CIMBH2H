@@ -1,0 +1,4 @@
+D:\CIMB\MALAYSIA\application\MAXMAIL\bin\Debug\MaxMail.dll
+D:\CIMB\MALAYSIA\application\MAXMAIL\bin\Debug\MaxMail.pdb
+D:\CIMB\MALAYSIA\application\MAXMAIL\obj\Debug\MaxMail.dll
+D:\CIMB\MALAYSIA\application\MAXMAIL\obj\Debug\MaxMail.pdb

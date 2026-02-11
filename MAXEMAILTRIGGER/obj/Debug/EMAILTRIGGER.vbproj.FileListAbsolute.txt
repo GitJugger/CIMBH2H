@@ -1,0 +1,13 @@
+D:\CIMB\MALAYSIA\application\MAXEMAILTRIGGER\bin\Debug\EMAILTRIGGER.exe.config
+D:\CIMB\MALAYSIA\application\MAXEMAILTRIGGER\bin\Debug\EMAILTRIGGER.exe
+D:\CIMB\MALAYSIA\application\MAXEMAILTRIGGER\bin\Debug\EMAILTRIGGER.pdb
+D:\CIMB\MALAYSIA\application\MAXEMAILTRIGGER\bin\Debug\EMAILTRIGGER.xml
+D:\CIMB\MALAYSIA\application\MAXEMAILTRIGGER\bin\Debug\MaxGateway.dll
+D:\CIMB\MALAYSIA\application\MAXEMAILTRIGGER\bin\Debug\MaxGeneric.dll
+D:\CIMB\MALAYSIA\application\MAXEMAILTRIGGER\bin\Debug\MaxMail.dll
+D:\CIMB\MALAYSIA\application\MAXEMAILTRIGGER\bin\Debug\MaxMiddleware.dll
+D:\CIMB\MALAYSIA\application\MAXEMAILTRIGGER\obj\Debug\EMAILTRIGGER.Resources.resources
+D:\CIMB\MALAYSIA\application\MAXEMAILTRIGGER\obj\Debug\EMAILTRIGGER.vbproj.GenerateResource.Cache
+D:\CIMB\MALAYSIA\application\MAXEMAILTRIGGER\obj\Debug\EMAILTRIGGER.exe
+D:\CIMB\MALAYSIA\application\MAXEMAILTRIGGER\obj\Debug\EMAILTRIGGER.xml
+D:\CIMB\MALAYSIA\application\MAXEMAILTRIGGER\obj\Debug\EMAILTRIGGER.pdb

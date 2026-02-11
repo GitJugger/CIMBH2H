@@ -1,0 +1,8 @@
+bin\Debug\MaxMail.dll
+bin\Debug\MaxMail.pdb
+obj\Debug\ResolveAssemblyReference.cache
+obj\Debug\MaxMail.dll
+obj\Debug\MaxMail.pdb
+bin\Release\MaxMail.dll
+obj\Release\ResolveAssemblyReference.cache
+obj\Release\MaxMail.dll

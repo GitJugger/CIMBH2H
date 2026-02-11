@@ -1,0 +1,5 @@
+D:\Development WorkSpace\Framework 2.0 Projects\MaxPayGate - 3.0\MaxModule\bin\MaxModule.dll
+D:\Development WorkSpace\Framework 2.0 Projects\MaxPayGate - 3.0\MaxModule\bin\MaxModule.xml
+D:\Development WorkSpace\Framework 2.0 Projects\MaxPayGate - 3.0\MaxModule\obj\Release\ResolveAssemblyReference.cache
+D:\Development WorkSpace\Framework 2.0 Projects\MaxPayGate - 3.0\MaxModule\obj\Release\MaxModule.dll
+D:\Development WorkSpace\Framework 2.0 Projects\MaxPayGate - 3.0\MaxModule\obj\Release\MaxModule.xml
