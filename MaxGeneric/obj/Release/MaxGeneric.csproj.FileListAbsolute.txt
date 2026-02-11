@@ -1,0 +1,3 @@
+D:\TMelmax\DEVELOPMENT\MY\UAT\Library\MaxGeneric\bin\Release\MaxGeneric.dll
+D:\TMelmax\DEVELOPMENT\MY\UAT\Library\MaxGeneric\obj\Release\MaxGeneric.csprojResolveAssemblyReference.cache
+D:\TMelmax\DEVELOPMENT\MY\UAT\Library\MaxGeneric\obj\Release\MaxGeneric.dll

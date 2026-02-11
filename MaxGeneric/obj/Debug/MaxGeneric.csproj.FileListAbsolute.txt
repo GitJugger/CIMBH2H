@@ -1,0 +1,9 @@
+D:\TMelmax\DEVELOPMENT\MY\UAT\Library\MaxGeneric\bin\Debug\MaxGeneric.dll
+D:\TMelmax\DEVELOPMENT\MY\UAT\Library\MaxGeneric\bin\Debug\MaxGeneric.pdb
+D:\TMelmax\DEVELOPMENT\MY\UAT\Library\MaxGeneric\obj\Debug\MaxGeneric.dll
+D:\TMelmax\DEVELOPMENT\MY\UAT\Library\MaxGeneric\obj\Debug\MaxGeneric.pdb
+D:\CIMB\MALAYSIA\application\MaxGeneric\bin\Debug\MaxGeneric.dll
+D:\CIMB\MALAYSIA\application\MaxGeneric\bin\Debug\MaxGeneric.pdb
+D:\CIMB\MALAYSIA\application\MaxGeneric\obj\Debug\MaxGeneric.dll
+D:\CIMB\MALAYSIA\application\MaxGeneric\obj\Debug\MaxGeneric.pdb
+D:\CIMB\MALAYSIA\application\MaxGeneric\obj\Debug\MaxGeneric.csprojResolveAssemblyReference.cache

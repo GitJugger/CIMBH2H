@@ -1,0 +1,3 @@
+obj\Debug\ResolveAssemblyReference.cache
+obj\Debug\CIMBGW_FileUpdater.Resources.resources
+obj\Debug\CIMBGW_FileUpdater.vbproj.GenerateResource.Cache

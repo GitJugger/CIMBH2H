@@ -1,0 +1,8 @@
+bin\Debug\MaxGeneric.dll
+bin\Debug\MaxGeneric.pdb
+obj\Debug\ResolveAssemblyReference.cache
+obj\Debug\MaxGeneric.dll
+obj\Debug\MaxGeneric.pdb
+bin\Release\MaxGeneric.dll
+obj\Release\ResolveAssemblyReference.cache
+obj\Release\MaxGeneric.dll
