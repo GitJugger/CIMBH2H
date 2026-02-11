@@ -1,0 +1,14 @@
+D:\TMelmax\DEVELOPMENT\MY\UAT\Library\MaxGateway\bin\Release\MaxGateway.dll
+D:\TMelmax\DEVELOPMENT\MY\UAT\Library\MaxGateway\bin\Release\MaxGateway.pdb
+D:\TMelmax\DEVELOPMENT\MY\UAT\Library\MaxGateway\bin\Release\MaxGateway.xml
+D:\TMelmax\DEVELOPMENT\MY\UAT\Library\MaxGateway\bin\Release\MaxGeneric.dll
+D:\TMelmax\DEVELOPMENT\MY\UAT\Library\MaxGateway\bin\Release\MaxMail.dll
+D:\TMelmax\DEVELOPMENT\MY\UAT\Library\MaxGateway\bin\Release\MaxMiddleware.dll
+D:\TMelmax\DEVELOPMENT\MY\UAT\Library\MaxGateway\bin\Release\MaxModule.dll
+D:\TMelmax\DEVELOPMENT\MY\UAT\Library\MaxGateway\bin\Release\TMXEncryptDecrypt.dll
+D:\TMelmax\DEVELOPMENT\MY\UAT\Library\MaxGateway\obj\Release\MaxGateway.vbprojResolveAssemblyReference.cache
+D:\TMelmax\DEVELOPMENT\MY\UAT\Library\MaxGateway\obj\Release\MaxGateway.Resources.resources
+D:\TMelmax\DEVELOPMENT\MY\UAT\Library\MaxGateway\obj\Release\MaxGateway.vbproj.GenerateResource.Cache
+D:\TMelmax\DEVELOPMENT\MY\UAT\Library\MaxGateway\obj\Release\MaxGateway.dll
+D:\TMelmax\DEVELOPMENT\MY\UAT\Library\MaxGateway\obj\Release\MaxGateway.xml
+D:\TMelmax\DEVELOPMENT\MY\UAT\Library\MaxGateway\obj\Release\MaxGateway.pdb
